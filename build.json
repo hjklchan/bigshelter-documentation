@@ -1,0 +1,14 @@
+{
+    "free": {
+        "NAME": "WP Documentation",
+        "SLUG": "wp-documentation",
+        "PREFIX": "wp_documentation",
+        "VERSION": "1.1.4"
+    },
+    "pro": {
+        "NAME": "WP Documentation Pro",
+        "SLUG": "wp-documentation-pro",
+        "PREFIX": "wp_documentation_pro",
+        "VERSION": "1.1.4"
+    }
+}
